@@ -8,6 +8,7 @@
 - Hillova šifra
 - Stupčana transpozicija
 - RSA (samo šifriranje i dešifriranje s poznatim ključem)
+- ElGamalova šifra (šifriranje i dešifriranje s (ne)poznatim privatnim ključem)
 
 # Općeniti alati
 - Analiza frekvencija slova, bigrama i trigrama
