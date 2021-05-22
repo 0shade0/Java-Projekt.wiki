@@ -1,4 +1,4 @@
-# Naslov projekta?
+# Krypt
 Planiramo razviti sustav koji bi se mogao koristiti u području kriptografije, točnije za šifriranje i dešifriranje otvorenog teksta, odnosno šifrata, prema zadanom ključu. Sustav će podržavati nekoliko odabranih kriptosustava, između kojih će korisnik moći odabrati. Potom će moći unijeti otvoreni tekst/šifrat i odabrani ključ te započeti šifriranje/dešifriranje. Ovisno o načinu (de)šifriranja kod pojedinih kriptosustava, također će biti potrebno implementirati neke od metoda i algoritama koje se koriste u teoriji brojeva, kao što su traženje modularnog multiplikativnog inverza, reda elementa, primitivnog korijena i slično. Osim ovoga, planiramo implementirati i nekoliko alata za analizu šifrata. Na taj način bi se, za određene kriptosustave, aplikacija mogla koristiti i kao pomoć pri dekriptiranju (u slučaju nepoznatog ključa). Tada bi korisnik prema rezultatima analize šifrata mogao zaključiti o kojem se ključu vjerojatno radi te ga isprobati unutar same aplikacije.
 
 ## Opis funkcionalnosti sustava
