@@ -9,13 +9,13 @@ Prilikom pokretanja aplikacije, prikazuje se uvodna stranica vidljiva na slici i
 
  Kao što je vidljivo, podržani kriptosustavi  su 
 -   Cezarova šifra,
--   afina šifra,
--   opća supstitucijska šifra,
+-   Afina šifra,
+-   Opća supstitucijska šifra,
 -   Cezarova šifra sa ključnom riječi,
 -   Vigenèreova šifra,
 -   Playfairova šifra,
 -   Hillova šifra,
--   stupčana transpozicija,
+-   Stupčana transpozicija,
 -   RSA,
 -   ElGamalova šifra.
 
