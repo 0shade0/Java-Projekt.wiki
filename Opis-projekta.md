@@ -5,7 +5,8 @@ Krypt je aplikacija kojom se za odabrane kriptosustave može provoditi šifriran
 ## Popis funkcionalnosti sustava
 Prilikom pokretanja aplikacije, prikazuje se uvodna stranica vidljiva na slici ispod. U gornjoj navigacijskoj traci moguće je odabrati jedan od podržanih kriptosustava ili alate za analizu teksta.
 
-	slika uvodna stranica
+
+![Uvodni prikaz](https://github.com/0shade0/Java-Projekt/blob/main/images/uvodna.PNG)
 
  Kao što je vidljivo, podržani kriptosustavi  su 
 -   Cezarova šifra,
@@ -27,7 +28,8 @@ Od alata za analizu teksta, dostupne su
 ## (De)šifriranje
 Prilikom odabira jednog od dostupnih kriptosustava, prikazuje se prozor sa svim dostupnim alatima za određeni kriptosustav. Kao primjer, ispod je prikazan izgled kalkulatora stupčane transpozicije.
 
-	slika stupčana transpozicija
+![Stupčana transpozicija](https://github.com/0shade0/Java-Projekt/blob/main/images/stupcana.PNG)
+
 ### Kalkulator
 U centralnom dijelu prikaza nalaze se svi elementi potrebni za šifriranje, odnosno dešifriranje teksta zadanom šifrom. Dostupni elementi su
 
@@ -40,7 +42,8 @@ U centralnom dijelu prikaza nalaze se svi elementi potrebni za šifriranje, odno
 
 Ovisno o odabiru šifre, ovi elementi se donekle razlikuju, a kod nekih šifri su dostupni i dodatni alati. Primjerice, kod Vigenèreove šifre, vidljive na slici ispod, dostupan je i alat za pronalazak (vjerojatne) duljine ključa koji se pokreće pritiskom na odgovarajući gumb.
 
-	slika vigenere
+![Vigenere](https://github.com/0shade0/Java-Projekt/blob/main/images/vigenere.PNG)
+
 Također, u ovom kalkulatoru se povijest korištenih ključeva prikazuje u padajućem izborniku, pomoću kojeg je također moguće odabrati jedan od njih za (de)šifriranje. Osim toga, dostupne su i neke druge opcije specifične za ovaj kriptosustav, kao na primjer odabir šifriranja pomoću ponavljajućeg ključa ili Vigenèreovog kvadrata te mogućnost odabira zadanog jezika (engleski, hrvatski ili njemački jezik).
 
 ### Opisi i graf performansi
@@ -59,5 +62,6 @@ U stupcu s desne strane, dostupni su sljedeći elementi
 ## Alati za analizu teksta
 Odabirom gumba *Analiza Teksta* u navigacijskoj traci, dostupno je još nekoliko alata za analizu teksta koji mogu pomoći pri dekriptiranju. Prikaz ovog dijela vidljiv je na slici ispod. Kao i kod ostalih kalkulatora, u lijevom stupcu se prikazuju općenite napomene o analizi teksta te informacije o frekvencijama slova, bigrama i trigrama u različitim jezicima (hrvatski, engleski i njemački jezik) te upute o korištenju. S desne strane je ponovno dostupna konzola i bilješke.
 
-	slika analiza teksta
+![Analiza teksta](https://github.com/0shade0/Java-Projekt/blob/main/images/analiza.PNG)
+
 U donjem okviru za unos teksta, korisnik unosi željeni tekst (u pravilu će to biti šifrat). Potom stiskom gumba može odabrati *Očisti*, čime se uneseni tekst briše, ili *Analiziraj*, čime započinje postupak analize teksta. U donjem lijevom kutu dostupan je ispis omjera samoglasnika i suglasniku u unesenom tekstu. U gornjem lijevom kutu, ispisuju se sva slova, bigrami i trigrami pronađeni u tekstu te njihove frekvencije. Tada je moguće odabrati jedan od bigrama ili trigrama, nakon čega se u unesenom tekstu drugom bojom označavaju sve pojave odabranog bigrama ili trigrama.
